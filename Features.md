@@ -7,11 +7,11 @@ A *feature* is a part of the language which can be enabled or disabled. For exam
 List of current features:
  - if
  - elif
+ - types
+    - array
 
 List of planned features:
  - static types
- - types
-    - array
  - for loop
  - functions
 
