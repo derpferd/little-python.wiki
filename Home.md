@@ -1,3 +1,1 @@
-#Welcome to the Little Python wiki!
-
-
+# Welcome to the Little Python wiki!
