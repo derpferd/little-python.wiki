@@ -11,10 +11,10 @@ List of current features:
  - elif
  - types
     - array
+ - for loop
 
 List of planned features:
  - static types
- - for loop
  - functions
 
 List of built-in features (features that can not be disabled):
