@@ -12,10 +12,10 @@ List of current features:
  - types
     - array
  - for loop
+ - functions
 
 List of planned features:
  - static types
- - functions
 
 List of built-in features (features that can not be disabled):
  - type int
